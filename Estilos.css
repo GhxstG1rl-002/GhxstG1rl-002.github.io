@@ -1,0 +1,29 @@
+h1, h2, h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1 {
+text-align: center;
+}
+h2,h3 {
+    text-align: left;
+}
+a{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: blueviolet;
+}
+body {
+    background-color: beige;
+}
+hr {
+    border: 4px rgb(245, 241, 190) dashed;
+}
+iframe {
+    border: 4px rgb(245, 241, 190) dashed;
+    border-radius: 20px;
+}
+.menu{
+    text-align: center;
+    list-style: none;
+}

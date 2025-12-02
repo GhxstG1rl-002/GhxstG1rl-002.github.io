@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+</head>
+<body>
+    <h1>Ingresa tus Datos</h1>
+    <form action="">
+        <fieldset>
+            <legend>Datos Personales</legend>
+            <label for="Nombre">Nombre:</label>
+            <input type="text" name="Nombre" id="Nombre" placeholder="Juan Perez">
+            <br><br>
+            <label for="Correo">Correo:</label>
+            <input type="email" name="Correo" id="Correo" placeholder="Hola@gmail.com">
+            <br><br>
+            <label for="Color">Color favorito:</label>
+            <input type="color" name="Color" id="Color">
+            <br><br>
+            <label for="Slider">Cómo te sientes hoy:</label>
+            😢<input type="range" name="Slider" id="Slider">🤗
+        </fieldset>
+        <fieldset>
+            <legend>Reseña</legend>
+            <label for="">¿Cómo nos conociste?</label>
+            <select name="Lista" id="Lista">
+                <option value="Facebook">Facebook</option>
+                <option value="Instagram">Instagram</option>
+                <option value="Google">Google</option>
+                <option value="ChatGPT">ChatGPT</option>
+            </select>
+            <br>
+            <p>¿Cómo nos conociste?</p>
+            <input type="radio" name="Lista2" id="Facebook">
+            <label for="Facebook">Facebook</label>
+            <input type="radio" name="Lista2" id="Instagram">
+            <label for="Instagram">Instagram</label>
+            <input type="radio" name="Lista2" id="Google">
+            <label for="Google">Google</label>
+            <input type="radio" name="Lista2" id="ChatGPT">
+            <label for="ChatGPT">ChatGPT</label>
+            <br><br>
+            <label for="">Escribe tu Reseña</label>
+            <br><br>
+            <textarea name="Mensaje" id="Mensaje" placeholder="Escribe tu opinión" cols="40" rows="12"></textarea>
+        </fieldset>
+    </form>
+</body>
+</html>

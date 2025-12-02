@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulación DOM 2</title>
+    <style>
+        .fondo{
+            background-color: honeydew;
+        }
+    </style>
+</head>
+<body>
+    <p id="texto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, eum.</p>
+    <div id="contenedor">
+        Contenido
+    </div>
+    <hr>
+    <button id="boton">Cambiar texto.</button>
+    <script>
+        const parrafo = document.getElementById("texto");
+        const contenedor = document.getElementById("contenedor");
+        const boton = document.getElementById("boton");
+
+        boton.addEventListener("click", () => {
+            parrafo.textContent = "Nuevo contenido";
+            parrafo.classList.add("fondo");
+            contenedor.innerHTML = '<h3 class = "fondo"> Este es el nuevo contenido</h3>';
+        });
+    </script>
+</body>
+</html>

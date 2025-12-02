@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Cuarto ejemplo con Bootstrap</title>
+    <style>
+        .fondo {
+            background-color: lavender;
+            border: 1px solid black;
+        }
+        .miboton {
+            background-color: chocolate;
+            border-color: chocolate;
+        }
+        .miboton:hover {
+            background-color:chocolate;
+        }
+        .card {
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fondo">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="imagenes/dragon.png" width="40" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Services</a>
+                </li>
+            </ul>
+            <button class="btn btn-outline-success">Contact</button>
+            </div>
+        </div>
+    </nav>
+    <div class="p-5 mb-4 bg-body-tertiary rounded-3 text-center">
+          <div class="container-fluid py-5">
+            <h1 class="display-5 fw-bold">Headline</h1>
+            <p class="col-md-8 fs-4 mx-auto">
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Est, id.
+            </p>
+            <button class="btn btn-primary btn-lg" type="button">
+              Get Started
+            </button>
+          </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <h2 class="text-center">Our Services</h2>
+        </div>
+        <div class="row mt-3 mb-5">
+            <div class="col-4">
+                <div class="card">
+                <img src="https://placehold.co/600x400" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Service #1</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed odit sint repudiandae officia omnis voluptatum!</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card">
+                <img src="https://placehold.co/600x400" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Service #1</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed odit sint repudiandae officia omnis voluptatum!</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card">
+                <img src="https://placehold.co/600x400" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Service #1</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed odit sint repudiandae officia omnis voluptatum!</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-6">
+                <div class="card mb-3">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="https://placehold.co/400x800" class="img-fluid rounded-end" alt="...">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, officiis.</p>
+                                <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="card mb-3">
+                    <div class="row g-0">
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, officiis.</p>
+                                <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <img src="https://placehold.co/400x800" class="img-fluid rounded-end" alt="...">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-6">
+                            <h2>About Us</h2>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, aliquid!</p>
+                </div>
+                <div class="col-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7947258512113!2d-78.43866252413176!3d-0.19704553540745856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d590e4018f0fd3%3A0x69717418176a242b!2sUniversidad%20San%20Francisco%20de%20Quito%20(USFQ)!5e0!3m2!1ses-419!2sec!4v1764086912680!5m2!1ses-419!2sec" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

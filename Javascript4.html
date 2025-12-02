@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 4</title>
+</head>
+<body>
+    <ul id="lista">
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+    </ul>
+    <hr>
+    <button id="agregar">Agregar</button>
+    <button id="quitar">Quitar</button>
+    <script>
+        const lista = document.getElementById("lista");
+        const agregar = document.getElementById("agregar");
+        const quitar = document.getElementById("quitar");
+
+        agregar.addEventListener("click", () => {
+            const nuevo = document.createElement("li");
+            nuevo.textContent = "Nuevo Elemento";
+            lista.append(nuevo);
+        });
+
+       quitar.addEventListener("click", () => {
+            const ultimo = lista.lastElementChild;
+            if (ultimo){
+            lista.removeChild(ultimo);
+            }
+        }); 
+    </script>
+</body>
+</html>

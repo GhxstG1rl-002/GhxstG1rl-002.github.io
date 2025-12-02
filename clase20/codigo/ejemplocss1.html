@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer ejemplo con HTML y CSS</title>
+    <style>
+        html {
+            font-size: 20px; /* 1 rem = 30px - 16px es el valor por defecto*/
+        }
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        h1 {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 4rem; /*4rem = 16 x 4 = 64px*/
+            color: rgb(44, 44, 224);
+        }
+        h2 {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 2rem; /*2rem = 16 x 2 = 32px*/
+            color: rgb(44, 44, 224);
+        }
+        p {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: midnightblue;
+            font-size: 0.5rem; /*0.5rem = 16 x 0.5 = 8px*/
+        }
+        strong {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: 900;
+            background-color: aquamarine;
+        }
+        fieldset {
+            background-color: aquamarine;
+        }
+        legend {
+            font-family: 'Courier New', Courier, monospace;
+            color: darkred;
+        }
+        #uno {
+            color: brown;
+        }
+        #dos {
+            color:darkgreen;
+        }
+        .resaltador {
+            background-color:khaki;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .caja {
+            margin: 2rem; /*2rem en top, left, bottom, right*/
+            padding: 2rem; /*2rem en top, left, bottom, right*/
+            border: 2px solid #2d2727;
+            width: 400px;
+            height: 200px;
+            background-color: cornflowerblue;
+        }
+        .caja2 {
+            margin: 2rem; /*2rem en top, left, bottom, right*/
+            padding: 2rem; /*2rem en top, left, bottom, right*/
+            border: 2px solid #2d2727;
+            width: 400px;
+            height: 200px;
+            background-color: cornflowerblue;
+            box-sizing: border-box; /*activa medidas exactas*/
+        }
+        .caja3 {
+            margin: 2rem; /*2rem en top, left, bottom, right*/
+            padding: 2rem; /*2rem en top, left, bottom, right*/
+            border: 2px solid #2d2727;
+            width: 400px;
+            height: fit-content;
+            background-color: cornflowerblue;
+            box-sizing: border-box; /*activa medidas exactas*/
+        }
+        .caja4 {
+            margin: 2rem; /*2rem en top, left, bottom, right*/
+            padding: 2rem; /*2rem en top, left, bottom, right*/
+            border: 2px solid #2d2727;
+            width: 50vw; /*50% del ancho*/
+            height: 100vh; /*100% del alto*/
+            background-color: cornflowerblue;
+            box-sizing: border-box; /*activa medidas exactas*/
+        }
+    </style>
+</head>
+<body>
+    <h1><span class="resaltador">Este es el titulo</span></h1>
+    <p id="uno">Lorem ipsum dolor sit amet consectetur adipisicing elit. Est, doloribus, quo temporibus vero culpa exercitationem commodi voluptates asperiores tenetur molestias molestiae eos vitae cumque officia ad. Vitae explicabo veritatis voluptatem.</p>
+    <h2>Este es un subtitulo</h2>
+    <p class="resaltador">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, debitis.</p>
+    <p id="dos">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequuntur provident sequi amet, eius recusandae optio.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id voluptate beatae ipsum <span class="resaltador">fugiat sed facere vel quasi optio</span>, consectetur aliquid?</p>
+    <p class="resaltador">Lorem ipsum dolor sit amet consectetur adipisicing elit. <strong>Non, libero.</strong></p>
+    <form action="">
+        <fieldset>
+            <legend class="resaltador">Titulo del fieldset</legend>
+            <input type="text" name="" id="" placeholder="Nombre">
+            <br>
+            <input type="text" name="" id="" placeholder="Correo">
+            <br>
+            <input type="submit" value="Enviar">
+        </fieldset>
+    </form>
+    <div class="caja">
+        Esta es mi caja
+    </div>
+    <article class="caja2">Lorem ipsum dolor.</article>
+    <article class="caja3">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolores ipsa dolore molestiae dolor reprehenderit optio, molestias dignissimos praesentium repellendus ab vel quo sint laudantium ducimus tenetur sed, dicta cum accusamus itaque doloribus quas excepturi nulla aspernatur? Beatae tempora reprehenderit placeat, reiciendis corrupti incidunt magnam dolore iusto deleniti blanditiis at aspernatur id officiis consectetur error cupiditate autem ipsum possimus dicta iure! Fuga, aperiam at tenetur rerum sunt sint quod, itaque labore nam facere officia non atque deserunt alias. Aut tempore sint repudiandae voluptas, in amet expedita delectus labore ullam, nam facilis cum ducimus dolores corrupti officia hic libero impedit. Qui, aperiam laudantium. Mollitia sequi voluptates voluptas illo natus, inventore iste animi similique a neque, facere porro recusandae, aut atque aliquid sit perspiciatis? Hic modi ex cum architecto officiis explicabo quam corrupti amet blanditiis sint aperiam, maiores illo ipsam omnis iste maxime saepe in eos ducimus voluptates dolore eius velit eum? Harum, praesentium esse suscipit modi molestiae consequatur veritatis! Aut explicabo libero atque nam, magnam laborum dolor, enim, modi laudantium adipisci sequi voluptas? Molestias optio impedit accusamus minus quibusdam ad nemo alias quaerat rerum! Eligendi odit, sed eos officiis tempore pariatur quia officia temporibus vero accusantium rerum ad id. Consequuntur, quas at?</article>
+    <article class="caja3">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolores ipsa dolore molestiae dolor reprehenderit optio</article>
+    <article class="caja4">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolores ipsa dolore molestiae dolor reprehenderit optio</article>
+</body>
+</html>

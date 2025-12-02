@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo CSS</title>
+    <style>
+        /*body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }*/
+        h1{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 4rem; /*4rem = 16 x 4  = 64px*/;
+            color: blueviolet;
+        }
+        p{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: midnightblue;
+            font-size: 20px;
+        }
+        strong{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: 900;
+            background-color:aqua !important;
+        }
+        fieldset{
+            background-color: aquamarine;
+        }
+        legend{
+            font-family: 'Courier New', Courier, monospace;
+            color: darkred;
+        }
+        #Uno{
+            color: darkmagenta;
+        }
+        #Dos{
+            color: darkviolet;
+        }
+        .resaltador {
+            background-color: khaki;
+        }
+        h2{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 4rem; /*4rem = 16 x 2  = 32px*/;
+            color: rgb(3, 88, 60);
+        }
+        .caja{
+            margin: 2rem; /*2 rem en top, left, bottom y right*/
+            padding: 2rem;
+            border: 2px solid rgb(222, 253, 190);
+            width: 400px;
+            height: 200px;
+            background-color: darkkhaki;
+        }
+        .caja2{
+            margin: 2rem; /*2 rem en top, left, bottom y right*/
+            padding: 2rem;
+            border: 2px solid rgb(222, 253, 190);
+            width: 400px;
+            height: 200px;
+            background-color: darkkhaki;
+            box-sizing: border-box; /*Activa medidas exactas*/
+        }
+        .caja3{
+            margin: 2rem; /*2 rem en top, left, bottom y right*/
+            padding: 2rem;
+            border: 2px solid rgb(222, 253, 190);
+            width: 400px;
+            height: fit-content;
+            background-color: darkkhaki;
+            box-sizing: border-box; /*Activa medidas exactas*/
+        }
+        .caja4{
+        margin: 2rem; /*2 rem en top, left, bottom y right*/
+            padding: 2rem;
+            border: 2px solid rgb(222, 253, 190);
+            width: 500vw; /*50% del ancho*/
+            height: 100vh; /*100% del alto*/
+            background-color: darkkhaki;
+            box-sizing: border-box; /*Activa medidas exactas*/
+        }
+
+    </style>
+</head>
+<body>
+   <h1><span class="resaltador">Título</span></h1>
+   <p id="Uno">Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, dolores sed? Quisquam fugit a libero soluta suscipit omnis non dignissimos autem officia modi perferendis cumque minus, consectetur id consequuntur enim.</p>
+   <h2>Subtítulo</h2>
+   <p id="Dos">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur ratione magnam unde atque distinctio, eaque, ipsam iure impedit totam sequi libero necessitatibus at mollitia nesciunt explicabo nisi maiores? Maxime, cum.</p>
+   <p class="resaltador">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam doloremque reprehenderit aut facere, suscipit iste molestiae illo, rem, eveniet praesentium sit! Omnis libero ex eos! Voluptatum adipisci quod eum autem.</p>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <strong>Ratione consequatur nostrum id quaerat quos sequi et consequuntur eaque possimus soluta?</strong></p>
+   <form action="">
+    <fieldset>
+        <legend>Título</legend>
+        <input type="text" name="" id="Nombre">
+        <br>
+        <input type="text" name="" id="Correo">
+        <br>
+        <input type="submit" value="Enviar">
+    </fieldset>
+   </form>
+   <div class="caja">
+    Esta es una caja.
+   </div>
+   <div class="caja2">
+    Esta es mi caja2.
+   </div>
+   <article class="caja3">
+    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Esse iure debitis perferendis quis quibusdam aspernatur reprehenderit officia nobis consectetur, praesentium blanditiis perspiciatis animi voluptates dolores deleniti quod asperiores amet eos sit expedita cupiditate laborum fugiat. Facere maiores beatae dolore ex, excepturi quasi aliquam totam facilis similique illum! Perspiciatis tempore omnis ad rerum, temporibus atque sint velit veritatis laudantium nobis debitis voluptate corrupti soluta quisquam adipisci eius quae libero veniam aliquid. Nulla, reprehenderit nihil neque quod vel itaque at dolores ipsam aperiam tempore odit. Id voluptatibus culpa repudiandae laboriosam dicta perspiciatis, aspernatur, autem modi consectetur in qui pariatur corrupti nulla placeat odio velit eligendi dolores a. Pariatur eaque mollitia ducimus molestias ullam minima repellendus inventore optio reiciendis quo quas, nam eos sunt exercitationem culpa sint id illo? Maiores mollitia sunt amet deserunt sint corrupti similique, neque porro. Commodi corrupti officiis rerum blanditiis, incidunt, sit earum possimus vero fugit deleniti recusandae quisquam, distinctio provident in soluta officia amet ducimus illum error quaerat voluptatum velit? A minima error libero dignissimos cum, voluptas assumenda molestiae, ad labore similique et. Animi labore ducimus sapiente quo numquam dolores inventore ab nostrum doloribus, vel iure, nam recusandae beatae eaque! Qui optio ducimus corrupti vel nam a sapiente.
+   </article>
+   <article class="caja4">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, voluptates earum illum aliquam aperiam voluptatibus eos enim tenetur ipsam veritatis assumenda placeat officia eligendi! Assumenda, ex. Debitis eligendi non itaque placeat eveniet, nulla veritatis iure praesentium, temporibus sequi corporis perspiciatis.
+   </article>
+</body>
+</html>

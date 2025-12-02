@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas semánticas</title>
+    <link rel="shortcut icon" href="imagenes/dragon.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Mi proceso de aprendizaje</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#html">Sobre HTML/CSS</a></li>
+                <li><a href="#inspiracion">Lo que me inspira</a></li>
+                <li><a href="#musica">Lo que me gusta escuchar</a></li>
+                <li><a href="#lugares">A dónde me gusta ir</a></li>
+                <li><a href="#contacto">Info de contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article id="html">
+            <h2>Estoy aprendiendo HTML y CSS</h2>
+            <p>Esta página es un ejemplo de lo que se puede hacer.</p>
+            <section>
+                <h3>HMTL</h3>
+                <figure>
+                    <img src="imagenes/html-logo.png" width="250">
+                    <figcaption>Este es el logo de HTML</figcaption>
+                </figure>
+                <h2>CSS</h2>
+                <figure>
+                    <img src="imagenes/css-logo.png" width="250">
+                    <figcaption>Este es el logo de CSS</figcaption>
+                </figure>
+            </section>
+            <section>
+                <h3>Mi rutina de aprendizaje</h3>
+                <ol>
+                    <li>Asistir a clases</li>
+                    <li>Revisar los materiales de la clase</li>
+                    <li>Entregar los deberes a tiempo</li>
+                    <li>Practicar</li>
+                </ol>
+            </section>
+        </article>
+        <hr>
+        <article id="inspiracion">
+            <h2>Lo que me inspira</h2>
+            <p>Cuando quiero diseñar, estos proyectos me sirven de inspiración</p>
+            <section>
+                <h3>UX/UI</h3>
+                <iframe src="https://www.behance.net/embed/project/229218621?ilo0=1" height="316" width="404" allowfullscreen lazyload frameborder="0" allow="clipboard-write" refererPolicy="strict-origin-when-cross-origin"></iframe>
+                <h3>Ilustración</h3>
+                <iframe src="https://www.behance.net/embed/project/221441603?ilo0=1" height="316" width="404" allowfullscreen lazyload frameborder="0" allow="clipboard-write" refererPolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+        </article>
+        <hr>
+        <article id="musica">
+            <h2>Lo que me gusta escuchar</h2>
+            <p>Esta es la música que me gusta escuchar cuando me quiero concentrar.</p>
+            <section>
+                <h3>Glass Animals</h3>
+                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/14IOe7ahxQPTwUYUQX3IFi?utm_source=generator" width="404" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </section>
+        </article>
+        <hr>
+        <article id="lugares">
+            <h2>A dónde me gusta ir</h2>
+            <p>Cuando quiero desestresarme, voy a estos lugares</p>
+            <section>
+                <h3>Juan Valdez</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7943323194168!2d-78.4396127896054!3d-0.19868199979852325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d590e6e7e61cab%3A0x883f3d9bd77e9c0e!2sJuan%20Valdez%20-%20Paseo%20San%20Francisco!5e0!3m2!1ses-419!2sec!4v1759420042246!5m2!1ses-419!2sec" width="404" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <h3>Sweet&Coffee</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.795091177893!2d-78.4373589896054!3d-0.19551409980173218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5919409ae08fb%3A0x9d00300d8544a1b8!2sSweet%20%26%20Coffee%20-%20Plaza%20Pampite!5e0!3m2!1ses-419!2sec!4v1759420104211!5m2!1ses-419!2sec" width="404" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </section>
+        </article>
+        <hr>
+        <article id="contacto">
+            <h2>Ponte en contacto</h2>
+            <p>Me gustaría saber de ti.</p>
+            <form action="http://httpbin.org/get">
+                <fieldset>
+                    <legend>Info personal</legend>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" name="nombre" id="nombre" placeholder="Ingresa tu nombre">
+                    <br>
+                    <label for="correo">E-mail</label>
+                    <input type="email" name="correo" id="correo" placeholder="hola@gmail.com">
+                    <br>
+                    <label for="tel">Teléfono</label>
+                    <input type="tel" name="tel" id="tel" placeholder="0998080155">
+                </fieldset>
+                <fieldset>
+                    <legend>Escoge tu(s) comida(s) favorita(s)</legend>
+                    <input type="checkbox" name="comida" id="tipica" value="tipica">
+                    <label for="tipica">Típica</label>
+                    <input type="checkbox" name="comida" id="italiana" value="italiana">
+                    <label for="italiana">Italiana</label>
+                    <input type="checkbox" name="comida" id="sushi" value="sushi">
+                    <label for="sushi">Sushi</label>
+                    <input type="checkbox" name="comida" id="mexicana" value="mexicana">
+                    <label for="mexicana">Mexicana</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Escríbeme algo</legend>
+                    <label for="mensaje">Mensaje</label>
+                    <br>
+                    <textarea name="mensaje" id="mensaje" placeholder="Escribe tu mensaje" cols="40" rows="5"></textarea>
+                </fieldset>
+                <br>
+                <input type="submit" value="Enviar Información"><input type="reset" value="Borrar">
+            </form>
+        </article>
+        <hr>
+    </main>
+    <footer>
+        <p>Universidad San Francisco de Quito - 2025</p>
+        <p>Copyright - Desarrollo Web 1</p>
+        <p><a href="#">Volver arriba</a></p>
+    </footer>
+</body>
+</html>

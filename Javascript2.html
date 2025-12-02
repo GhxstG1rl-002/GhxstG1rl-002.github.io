@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulación DOM</title>
+    <style>
+        .fondo{
+            background-color: darkmagenta;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenido</h1>
+    <p id="texto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio illo incidunt unde inventore ut aspernatur tenetur possimus molestias. Nesciunt, inventore.</p>
+    <h2>Desarrollo Web</h2>
+    <h2 class="fondo"> USFQ - 2025</h2>
+    <Script>
+        const h2 = document.getElementsByTagName("h2");
+        console.log(h2);
+        const texto = document.getElementById("texto");
+        console.log(texto);
+        const fondo = document.getElementsByClassName("fondo");
+        console.log(fondo);
+        const h1 = document.querySelector("h1");
+        console.log(h1);
+        const texto2 = document.querySelector("#texto");
+        console.log(texto2);
+        const titulo = document.querySelectorAll("h2");
+        console.log(titulo);
+    </Script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+h1, h2, h3 {
+    font-family: 'Courier New', Courier, monospace;
+}
+h1 {
+    text-align: center;
+}
+h2, h3 {
+    text-align: left;
+}
+a {
+    text-decoration: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+    color: darkslategrey;
+}
+body {
+    background-color: floralwhite;
+}
+hr {
+    border: 4px cornflowerblue dashed;
+    margin: 100px;
+}
+iframe {
+    border: 4px cornflowerblue dashed;
+    border-radius: 20px;
+}
+.menu {
+    text-align: center;
+    list-style: none;
+}

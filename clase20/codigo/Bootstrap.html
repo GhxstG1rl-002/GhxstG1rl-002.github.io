@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .fondo{
+            background-color: darkmagenta;
+            border: 1px solid black;
+        }
+        .miboton{
+            background-color: blueviolet;
+            border-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hola :u</h1>
+    <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere, quae!</h2>
+    <div class="container">
+        <h1>Hola :u</h1>
+        <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere, quae!</h2>
+    </div>
+    <br>
+    <div class="container">
+        <div class="row">
+            <div class="col-6 fondo"> Columna de 6</div>
+            <div class="col-6 fondo"> Columna de 6</div>
+            <div class="col-6 fondo"> Columna de 6</div>
+            <div class="col-6 fondo"> Columna de 6</div>
+        </div>
+        <div class="row">
+            <div class="col-4"><button type="button" class="btn btn-primary">Primary</button></div>
+            <div class="col-4"><button type="button" class="btn btn-secondary">Secondary</button></div>
+            <div class="col-4"><button type="button" class="btn btn-success">Success</button></div>
+            <div class="col-4"><button type="button" class="btn btn-success miboton">Success</button></div>
+    </div>
+    <br>
+    </div>
+        <div class="container-fluid fondo">
+            <h1>Encabezado 100% ancho</h1>
+        </div>
+</body>
+</html>

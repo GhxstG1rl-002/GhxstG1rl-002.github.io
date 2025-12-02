@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de contacto</title>
+</head>
+<body>
+    <h1>Ingresa tus datos</h1>
+    <form action="">
+        <fieldset>
+            <legend>Datos personales</legend>
+            <label for="nombre">Nombre:</label>
+            <input type="text" name="nombre" id="nombre" placeholder="Juan Perez">
+            <br><br>
+            <label for="correo">Correo:</label>
+            <input type="email" name="correo" id="correo" placeholder="hola@gmail.com">
+            <br><br>
+            <label for="color">Color favorito:</label>
+            <input type="color" name="color" id="color">
+            <br><br>
+            <label for="slider">Cómo te sientes hoy?</label>
+            🙁<input type="range" name="slider" id="slider">🙂
+        </fieldset>
+        <fieldset>
+            <legend>Detalles de tu reseña</legend>
+            <label for="lista">Cómo te enteraste sobre nosotros?</label>
+            <select name="lista" id="lista">
+                <option value="facebook">Facebook</option>
+                <option value="instagram">Instagram</option>
+                <option value="google">Google</option>
+                <option value="chatgpt">ChatGPT</option>
+            </select>
+            <p>Cómo te enteraste sobre nosotros?</p>
+            <input type="radio" name="lista2" id="facebook">
+            <label for="facebook">Facebook</label>
+            <input type="radio" name="lista2" id="instagram">
+            <label for="instagram">Instagram</label>
+            <input type="radio" name="lista2" id="google">
+            <label for="google">Google</label>
+            <input type="radio" name="lista2" id="chatgpt">
+            <label for="chatgpt">ChatGPT</label>
+            <br><br>
+            <label for="mensaje">Escribe tu reseña</label>
+            <br>
+            <textarea name="mensaje" id="mensaje" placeholder="Escribe tu opinion sobre nosotros" cols="40" rows="5"></textarea>
+        </fieldset>
+        <br>
+        <input type="submit" value="Enviar datos">
+    </form>
+</body>
+</html>

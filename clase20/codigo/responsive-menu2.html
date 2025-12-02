@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página completa con CSS</title>
+    <link rel="stylesheet" href="estilos-pagina2.css">
+    <link rel="stylesheet" href="menu2.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <script src="wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar-menu">
+            <div class="navbar-logo"><img src="imagenes/dragon.png" width="60" alt=""></div> <!-- Logo de la pagina -->
+            <ul class="navbar-links" id="navbar-links"> <!-- Enlaces de navegación -->
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Acerca de</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+            <div class="navbar-toggle" id="navbar-toggle"> <!-- Menu hamburguesa -->
+                <div class="bar"></div> <!-- Dibuja una linea del menu hamburguesa -->
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="inicio fade-in">
+            <h1>Bienvenido a mi página</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, natus!</p>
+            <div>
+                <button class="boton btn-primario">Call-to-action</button>
+            </div>
+            <div>
+                <button class="btn-alerta boton">Call-to-action</button>
+            </div>
+        </section>
+        <section class="inicio wow animate__animated animate__slideInUp">
+            <form action="">
+                <label for="nombre" class="campo">Nombre: </label>
+                <input type="text" name="nombre" id="nombre" placeholder="Ingresa tu nombre" required>
+                <button type="submit" class="boton btn-primario">Enviar</button>
+            </form>
+        </section>
+        <section class="inicio wow animate__animated animate__slideInUp">
+            <form action="">
+                <label for="nombre" class="campo">Nombre: </label>
+                <input type="text" name="nombre" id="nombre" placeholder="Ingresa tu nombre" required>
+                <button type="submit" class="boton btn-primario">Enviar</button>
+            </form>
+        </section>
+        <section class="inicio wow animate__animated animate__slideInUp">
+            <form action="">
+                <label for="nombre" class="campo">Nombre: </label>
+                <input type="text" name="nombre" id="nombre" placeholder="Ingresa tu nombre" required>
+                <button type="submit" class="boton btn-primario">Enviar</button>
+            </form>
+        </section>
+        <section class="tarjetas inicio">
+            <div class="tarjeta wow animate__animated animate__zoomIn">
+                Elemento 1
+            </div>
+            <div class="tarjeta wow animate__animated animate__zoomIn">
+                Elemento 2
+            </div>
+            <div class="tarjeta wow animate__animated animate__zoomIn">
+                Elemento 3
+            </div>
+            <div class="tarjeta wow animate__animated animate__zoomIn">
+                Elemento 4
+            </div>
+            <div class="tarjeta wow animate__animated animate__zoomIn">
+                Elemento 5
+            </div>
+            <div class="tarjeta wow animate__animated animate__zoomIn">
+                Elemento 6
+            </div>
+            <div class="tarjeta wow animate__animated animate__zoomIn">
+                Elemento 7
+            </div>
+        </section>
+    </main>
+    <footer class="wow animate__animated animate__zoomIn">
+        <p>Desarrollo Web 1</p>
+        <p>USFQ</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
